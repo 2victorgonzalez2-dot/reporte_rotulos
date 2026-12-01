@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#C8102E"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="6"/>
+  <!-- Bold architectural CV monogram -->
+  <path d="M226 164H152C116 164 92 188 92 224V288C92 324 116 348 152 348H226V304H158C144 304 136 296 136 282V230C136 216 144 208 158 208H226V164Z" fill="#FFFFFF"/>
+  <path d="M250 164H298L334 294L370 164H418L358 348H310L250 164Z" fill="#FFFFFF"/>
+  <!-- Bottom signage accent bar -->
+  <rect x="92" y="380" width="328" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.92"/>
+</svg>
